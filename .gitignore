@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+.DS_Store
+
+# Docker & Database
+docker/postgres_data/
+*.csv
+
+# Environments
+.env
