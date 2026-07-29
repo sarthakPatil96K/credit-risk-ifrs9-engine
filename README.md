@@ -57,7 +57,7 @@ graph LR
     B <-->|TCP/5432| C[(PostgreSQL)]
     B -.-> D[LightGBM Models]
     C -.-> E[Materialized Views]
-
+```
     Data Tier (PostgreSQL 14): Snowflake schema optimized for OLAP aggregations. Materialized views pre-compute heavy KPIs to ensure the Executive Dashboard loads instantly.
 
     Backend Tier (Python / FastAPI): Modular REST API handling ML inference, financial mathematics, and stress testing simulations.
